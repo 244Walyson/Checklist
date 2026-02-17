@@ -1,0 +1,11 @@
+venv
+.env
+conversations
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+__pycache__/
+**/__pycache__/
+*.pyc
